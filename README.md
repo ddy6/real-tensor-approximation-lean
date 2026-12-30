@@ -49,3 +49,7 @@ The audit checks the axiom dependencies of declarations in the 108 imported proo
 Research director and depositor · [D. D. Yandell](https://orcid.org/0000-0002-9169-3871) · [GitHub](https://github.com/ddy6)
 
 At the project director’s request, generative language models used through OpenAI Codex developed the mathematical argument, wrote the Lean proofs and prepared the documentation and automated checks. The formalization is available for independent review. No claim of first discovery or independent expert validation is made.
+
+## License
+
+The original material in this proof package is distributed under the [Apache License 2.0](LICENSE). Lean, Mathlib and the other dependencies retain their respective licenses.
